@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Flexbox Exercise 3</title>
+    <style>
+      
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      header, .middle, footer, main, .sidebar, .item {
+        border-radius: 0.5rem;
+      }
+
+      header {
+        background: #1e90ff;
+        box-shadow: 0 4px 6px #0077ea; 
+        padding: 1rem;
+      }
+
+      footer {
+        background: #4169e1; 
+        box-shadow: 0 -4px 6px #1d4d88; 
+        padding: 1rem;
+      }
+
+      .middle {
+        flex-grow: 1; 
+        display: flex;
+        margin: 1rem;
+        gap: 1rem;
+      }
+      
+      /* --- Middle Section Columns (Main and Sidebar) --- */
+      main {
+        background: #3cb371;
+        box-shadow: 0 4px 6px #2f8d59;
+        flex-grow: 1; 
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem; 
+        padding: 1rem; 
+      }
+
+      .sidebar {
+        background: #ff6347;
+        box-shadow: 0 4px 6px #e02200;
+        width: 15rem; 
+        flex-shrink: 0; 
+        padding: 1rem;
+      }
+
+      /* --- Inner Items --- */
+      .item {
+        background: #2f8d59;
+        box-shadow: 0 4px 6px #226741;
+        flex-grow: 1; 
+        min-width: calc(25% - 1rem - 1rem);
+        
+        height: 3rem; 
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      header:before { content: "header"; }
+      footer:before { content: "footer"; }
+      .sidebar:before { content: "sidebar"; }
+      main:before { content: "main"; display: block; width: 100%; height: 0; visibility: hidden; }
+      .item:before { content: "item"; }
+
+    </style>
+  </head>
+  <body>
+    <div class="middle">
+      <main>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+      </main>
+      <section class="sidebar"></section>
+    </div>
+    <header></header>
+    <footer></footer>
+  </body>
+</html>
